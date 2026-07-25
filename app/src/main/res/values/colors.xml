@@ -1,0 +1,22 @@
+<resources>
+    <color name="ic_launcher_background">#3F51B5</color>
+
+    <!-- Light theme palette -->
+    <color name="surface_bg">#FBF8F2</color>
+    <color name="surface_bg_top">#FFFDF8</color>
+    <color name="surface_bg_bottom">#F3E8D8</color>
+    <color name="on_surface">#2B2B3D</color>
+    <color name="on_surface_secondary">#6B6B7A</color>
+    <color name="glow_start">#BFE9D0</color>
+    <color name="glow_end">#6FC79A</color>
+    <color name="on_glow">#1F4D38</color>
+    <color name="button_start">#5B4FE8</color>
+    <color name="button_end">#1A1A3D</color>
+    <color name="on_button">#FFFFFF</color>
+    <color name="chip_bg_accent">#E4F2EC</color>
+    <color name="chip_text_accent">#2F6E56</color>
+    <color name="chip_bg_muted">#F1EEE8</color>
+    <color name="chip_text_muted">#8A8574</color>
+    <color name="blob_color_1">#DDBFE9D0</color>
+    <color name="blob_color_2">#DDC9B8F0</color>
+</resources>

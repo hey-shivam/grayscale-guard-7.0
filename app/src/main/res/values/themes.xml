@@ -1,0 +1,13 @@
+<resources>
+    <style name="Theme.GrayscaleGuard" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- BUG FIX: theme had zero customization, so the status bar was
+             using Material Components' default purple, clashing hard with
+             our cream background instead of blending seamlessly like the
+             mockup. Now it matches the app's own background exactly. -->
+        <item name="android:statusBarColor">@color/surface_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="colorPrimary">@color/button_start</item>
+        <item name="colorPrimaryDark">@color/button_end</item>
+        <item name="colorAccent">@color/button_start</item>
+    </style>
+</resources>

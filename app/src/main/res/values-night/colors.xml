@@ -1,0 +1,21 @@
+<resources>
+    <!-- Dark theme palette — same names, different values. Android picks
+         this file automatically when the phone is in dark mode. -->
+    <color name="surface_bg">#13131A</color>
+    <color name="surface_bg_top">#1B1B26</color>
+    <color name="surface_bg_bottom">#0D0D12</color>
+    <color name="on_surface">#EEEEEE</color>
+    <color name="on_surface_secondary">#9A9AA8</color>
+    <color name="glow_start">#4FD39A</color>
+    <color name="glow_end">#17A06B</color>
+    <color name="on_glow">#0B2E20</color>
+    <color name="button_start">#4FD39A</color>
+    <color name="button_end">#17A06B</color>
+    <color name="on_button">#0B2E20</color>
+    <color name="chip_bg_accent">#1C2A24</color>
+    <color name="chip_text_accent">#4FD39A</color>
+    <color name="chip_bg_muted">#1C1C22</color>
+    <color name="chip_text_muted">#6A6A76</color>
+    <color name="blob_color_1">#664FD39A</color>
+    <color name="blob_color_2">#667C8CFF</color>
+</resources>

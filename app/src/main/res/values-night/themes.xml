@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.GrayscaleGuard" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/surface_bg</item>
+        <!-- Dark background needs light status bar icons, unlike the light theme above -->
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorPrimary">@color/button_start</item>
+        <item name="colorPrimaryDark">@color/button_end</item>
+        <item name="colorAccent">@color/button_start</item>
+    </style>
+</resources>
